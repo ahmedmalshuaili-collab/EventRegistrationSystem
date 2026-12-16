@@ -36,3 +36,4 @@ After testing the program, initialize a Git repository, make meaningful commits,
 
 ## Team management
 Add the real names of group members and explain the tasks completed by each member.
+Project documentation updated.
