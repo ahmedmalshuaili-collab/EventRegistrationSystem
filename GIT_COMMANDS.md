@@ -32,3 +32,4 @@ git log --oneline --graph --all
 ```
 
 Then create a new repository on GitHub and follow GitHub's instructions to connect and push this folder. Do not claim the push or screenshots are complete until you have done them. Use screenshots from your own GitHub repository.
+Project files are tracked using Git, and changes are saved through commits.
