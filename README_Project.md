@@ -13,9 +13,10 @@ The Event Registration System is a simple Python mini-application. It allows a u
 
 ## How to run the program
 1. Install Python 3.
-2. Download or clone this project folder.
-3. Open a terminal in the project folder.
-4. Run:
+2. Install Jupyter Notebook.
+3. Open Jupyter Notebook.
+4. Open the file notebooks_a (1).ipynb.
+5. Run the code cells to use and test the project.
 
    ```bash
    python main.py
